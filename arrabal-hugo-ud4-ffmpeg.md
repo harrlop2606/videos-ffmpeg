@@ -1,7 +1,7 @@
 # Informe · Práctica UD4 · Vídeo y audio con FFmpeg
 
-Nombre y apellidos:
-Grupo:
+Nombre y apellidos:Hugo Arrabal López
+Grupo:2ºDAW
 
 Este informe es lo único que se entrega. Copia los comandos tal como los has escrito
 y los datos tal como los muestra la herramienta. Los pesos se anotan en kB.
@@ -11,7 +11,7 @@ y los datos tal como los muestra la herramienta. Los pesos se anotan en kB.
 Primera línea de `ffmpeg -version`:
 
 ```
-(pega aquí la línea)
+ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
 ```
 
 Salida de la comprobación de los cuatro codificadores
@@ -19,7 +19,11 @@ Salida de la comprobación de los cuatro codificadores
 `ffmpeg -encoders | findstr "libx264 libvpx-vp9 libmp3lame libopus"` en Windows):
 
 ```
-(pega aquí la salida)
+ V....D libx264              libx264 H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10 (codec h264)
+ V....D libx264rgb           libx264 H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10 RGB (codec h264)
+ V....D libvpx-vp9           libvpx VP9 (codec vp9)
+ A....D libmp3lame           libmp3lame MP3 (MPEG audio layer 3) (codec mp3)
+ A....D libopus              libopus Opus (codec opus)
 ```
 
 ## 2. Material de partida (ffprobe)
