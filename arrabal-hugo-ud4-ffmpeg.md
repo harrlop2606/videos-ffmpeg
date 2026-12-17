@@ -53,8 +53,8 @@ El porcentaje del vídeo se calcula sobre `entrada.mov` y el del audio sobre `en
 
 | Archivo | Comando (una sola línea) | Resultado según ffprobe (duración y resolución) |
 |---------|--------------------------|--------------------------------------------------|
-| recorte.mp4 |  |  |
-| poster.jpg |  |  |
+| recorte.mp4 | ffmpeg -i entrada.mov -ss 2 -t 8 -vf scale=640:-2 -c:v libx264 -crf 23 -c:a aac recorte.mp4 | Duración 00:00:08.00, resolución 640x360 |
+| poster.jpg | ffmpeg -i entrada.mov -ss 3 -frames:v 1 poster.jpg | Una sola imagen (duración 00:00:00.04), resolución 1280x720 |
 
 ## 5. Efecto de -crf
 
