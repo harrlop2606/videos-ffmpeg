@@ -32,8 +32,8 @@ Datos que muestra `ffprobe -hide_banner` para cada archivo.
 
 | Archivo | Contenedor | Códec | Resolución o canales | Duración | Tasa de bits | Peso |
 |---------|------------|-------|----------------------|----------|--------------|------|
-| entrada.mov |  |  |  |  |  |  |
-| entrada.wav |  |  |  |  |  |  |
+| entrada.mov | mov,mp4,m4a,3gp,3g2,mj2	 | vídeo h264 (High) + audio aac (LC) | 1280x720 | 00:00:15.00	 | 3537 kb/s | 6477 kB |
+| entrada.wav | wav | pcm_s16le	 | 1 canal (mono) | 00:00:40.00	 | 705 kb/s | 3445 kB |
 
 ## 3. Conversiones
 
@@ -42,8 +42,8 @@ resultante, no lo que pediste en el comando.
 
 | Archivo | Comando (una sola línea) | Códec según ffprobe | Peso | % del original |
 |---------|--------------------------|---------------------|------|----------------|
-| video.mp4 |  |  |  |  |
-| video.webm |  |  |  |  |
+| video.mp4 | ffmpeg -i entrada.mov -c:v libx264 -crf 23 -c:a aac -movflags +faststart video.mp4 | vídeo h264 (High) + audio aac (LC) | 1572 kB | 24,3 % |
+| video.webm | 	ffmpeg -i entrada.mov -c:v libvpx-vp9 -crf 33 -b:v 0 -c:a libopus video.webm | vídeo vp9 (Profile 0) + audio opus | 619 kB | 9,6 % |
 | audio.mp3 |  |  |  |  |
 | audio.opus |  |  |  |  |
 
