@@ -63,13 +63,12 @@ compáralos antes de contestar.
 
 | -crf | Peso | ¿Se nota la pérdida de calidad? |
 |------|------|---------------------------------|
-| 18 |  |  |
-| 23 |  |  |
-| 28 |  |  |
-| 35 |  |  |
+| 18 | 4272 kB | No |
+| 23 | 1434 kB | Levemente |
+| 28 | 533 kB | Levemente |
+| 35 | 222 kB | Si |
 
-Conclusión: qué ocurre con el peso al subir el valor, a partir de qué valor empiezas a notar
-la pérdida y cuál elegirías para la web y por qué.
+Conclusión: al subir el valor de -crf el peso baja muy deprisa: de 4272 kB con -crf 18 a 222 kB con -crf 35, que es solo un 5 % del tamaño inicial. Con -crf 18 no noté pérdida; empiezo a notarla levemente a partir de -crf 23, y con -crf 35 se ve claramente. Para la web elegiría -crf 28: pesa 533 kB, un 37 % de lo que pesa con -crf 23 (1434 kB), y la pérdida sigue siendo leve, así que la página carga mucho más rápido sin un deterioro molesto.
 
 ## 6. Contenido de la carpeta
 
