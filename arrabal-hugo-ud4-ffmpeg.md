@@ -44,8 +44,8 @@ resultante, no lo que pediste en el comando.
 |---------|--------------------------|---------------------|------|----------------|
 | video.mp4 | ffmpeg -i entrada.mov -c:v libx264 -crf 23 -c:a aac -movflags +faststart video.mp4 | vídeo h264 (High) + audio aac (LC) | 1572 kB | 24,3 % |
 | video.webm | 	ffmpeg -i entrada.mov -c:v libvpx-vp9 -crf 33 -b:v 0 -c:a libopus video.webm | vídeo vp9 (Profile 0) + audio opus | 619 kB | 9,6 % |
-| audio.mp3 |  |  |  |  |
-| audio.opus |  |  |  |  |
+| audio.mp3 | 	ffmpeg -i entrada.wav -c:a libmp3lame -q:a 4 audio.mp3 | mp3 (mp3float), 44100 Hz, mono | 349 kB | 10,1 % |
+| audio.opus | 	ffmpeg -i entrada.wav -c:a libopus -ac 1 -b:a 32k audio.opus | opus, 48000 Hz, mono | 178 kB | 5,2 % |
 
 El porcentaje del vídeo se calcula sobre `entrada.mov` y el del audio sobre `entrada.wav`.
 
