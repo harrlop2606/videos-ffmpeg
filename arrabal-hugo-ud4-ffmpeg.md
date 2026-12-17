@@ -75,5 +75,7 @@ Conclusión: al subir el valor de -crf el peso baja muy deprisa: de 4272 kB con 
 Pega la salida de `ls -l` (Linux) o de `dir` (Windows), entre las tres comillas.
 
 ```
-(pega aquí el listado)
+-a---l        17/12/2026     22:45         226894 v35.mp4                                                                                                                                               
+-a---l        17/12/2026     22:32        1609959 video.mp4                                                                                                                                             
+-a---l        17/12/2026     22:32         634242 video.webm
 ```
